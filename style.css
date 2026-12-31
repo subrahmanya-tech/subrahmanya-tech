@@ -1,0 +1,348 @@
+:root {
+    --bg: #0F172A;
+    --card: #1E293B;
+    --border: #334155;
+    --primary: #2563EB;
+    --primary-hover: #1D4ED8;
+    --text: #FFFFFF;
+    --muted: #94A3B8;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+/* ================= NAVBAR ================= */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(15, 23, 42, 0.92);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 16px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo a {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.logo span {
+    color: var(--primary);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 24px;
+}
+
+.nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: var(--text);
+}
+
+/* ================= BUTTONS ================= */
+.btn {
+    display: inline-block;
+    background: var(--primary);
+    color: var(--text);
+    padding: 11px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid var(--primary);
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.btn:hover {
+    background: var(--primary-hover);
+    transform: translateY(-1px);
+}
+
+.btn-sm {
+    padding: 8px 16px;
+    font-size: 13px;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--text);
+}
+
+.btn-outline:hover {
+    background: var(--card);
+    border-color: var(--primary);
+}
+
+/* ================= LAYOUT & SECTIONS ================= */
+main {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.section {
+    padding: 72px 0;
+    border-top: 1px solid rgba(51, 65, 85, 0.45);
+}
+
+.section-title {
+    font-size: 30px;
+    margin-bottom: 32px;
+}
+
+.section-title span {
+    color: var(--primary);
+}
+
+/* ================= HERO ================= */
+.hero {
+    min-height: 78vh;
+    display: flex;
+    align-items: center;
+    padding: 64px 0;
+}
+
+.hero-content {
+    max-width: 680px;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(37, 99, 235, 0.15);
+    color: #93C5FD;
+    border: 1px solid rgba(37, 99, 235, 0.4);
+    padding: 6px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.15;
+    margin-bottom: 10px;
+}
+
+.hero h1 span {
+    color: var(--primary);
+}
+
+.hero h2 {
+    font-size: 24px;
+    font-weight: 500;
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.hero-actions.center {
+    justify-content: center;
+}
+
+/* ================= ABOUT ================= */
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-image img {
+    width: 240px;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 16px;
+    border: 2px solid var(--border);
+    background: var(--card);
+}
+
+.about-content h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.about-content p {
+    color: var(--muted);
+    margin-bottom: 14px;
+}
+
+.about-details {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 18px;
+}
+
+.detail-pill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+/* ================= CARDS & GRIDS ================= */
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+}
+
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 12px;
+}
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 22px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.project-subtitle,
+.meta {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+}
+
+.tags span {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    color: #CBD5E1;
+    padding: 5px 10px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.project-points {
+    color: var(--muted);
+    padding-left: 18px;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.project-points li {
+    margin-bottom: 8px;
+}
+
+/* ================= EXPERIENCE & EDUCATION ================= */
+.timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 22px;
+    margin-bottom: 22px;
+}
+
+.edu-item {
+    margin-bottom: 14px;
+}
+
+.edu-item:last-child {
+    margin-bottom: 0;
+}
+
+.cert-card {
+    margin-top: 8px;
+}
+
+/* ================= CONTACT & FOOTER ================= */
+.contact-section {
+    text-align: center;
+}
+
+.contact-text {
+    color: var(--muted);
+    max-width: 540px;
+    margin: 0 auto 24px;
+}
+
+.footer {
+    text-align: center;
+    padding: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .about-container {
+        flex-direction: column;
+        text-align: left;
+        align-items: flex-start;
+    }
+}
